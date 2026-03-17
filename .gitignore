@@ -1,0 +1,66 @@
+# ── Build artifacts ───────────────────────────────────────────────────────
+build/
+cmake-build-*/
+out/
+install/
+
+# ── MSVC ─────────────────────────────────────────────────────────────────
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.dll
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+.vs/
+x64/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+
+# ── GCC / Clang ───────────────────────────────────────────────────────────
+*.o
+*.a
+*.so
+*.dylib
+xgb_simple
+xgb_benchmark
+
+# ── CMake generated ───────────────────────────────────────────────────────
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# ── Model files (runtime output, not source) ──────────────────────────────
+regression_model.json
+regression_model.bin
+*.bin
+ckpt_*.json
+
+# ── Dashboard output (runtime) ────────────────────────────────────────────
+dashboard_output/
+
+# ── Python cache ──────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+.env
+venv/
+
+# ── OS clutter ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
